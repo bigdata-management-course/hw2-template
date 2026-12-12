@@ -1,0 +1,8 @@
+data/
+out/t1_clean/
+smoke/sample/
+__pycache__/
+*.zip
+*.csv.gz
+spark-warehouse/
+metastore_db/
